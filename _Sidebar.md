@@ -1,4 +1,4 @@
-* Community
+* 4Agile
   * [[Sites Using React]]
   * [[Examples]]
   * [[Complementary Tools]]
